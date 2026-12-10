@@ -2879,6 +2879,15 @@
       "color": "#00bcd4",
       "author": "Jferrer",
       "id": "1796657064957"
+    },
+    {
+      "title": "Urlaub",
+      "startDate": "2027-01-04",
+      "endDate": "2027-01-11",
+      "note": "",
+      "color": "#a1887f",
+      "author": "Peter",
+      "id": "1796905853004"
     }
   ],
   "userDirectory": {
